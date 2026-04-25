@@ -12,6 +12,7 @@
         "assignmentId": "41287"
     },
     "dependencies": {
-        "autocorector": "^4.1.0"
+        "autocorector": "^4.1.0",
+        "express-generator": "^4.16.1"
     }
 }
